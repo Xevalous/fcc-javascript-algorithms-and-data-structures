@@ -1,6 +1,6 @@
 # freeCodeCamp: JavaScript Algorithms and Data Structures
 
-Lima proyek sertifikasi dari kurikulum *JavaScript Algorithms and Data Structures* freeCodeCamp yang saya kerjakan secara otodidak.
+Lima proyek sertifikasi dari kurikulum *JavaScript Algorithms and Data Structures* freeCodeCamp yang saya kerjakan menggunakan JavaScript.
 
 ## Daftar Proyek
 
